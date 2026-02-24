@@ -1,0 +1,15 @@
+body {
+    background-color: pink;
+    color: rgb(245, 135, 194);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+h1 { 
+    color: deeppink;
+}
+h3 { 
+    color: rgb(236, 19, 128);
+}
+p { 
+    color: rgb(0, 0, 0);
+}
